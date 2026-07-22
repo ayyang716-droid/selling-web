@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velour — Shop Fashion &amp; Lifestyle</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Velour<span>.</span></a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link active">Shop</a>
+      <a href="cart.html" class="nav-link cart-link">
+        Cart
+        <span class="cart-badge" id="cart-count" hidden>0</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="hero-badge">New Season Collection</span>
+        <h1>Style that moves<br>with <em>you.</em></h1>
+        <p class="lead">
+          Curated shoes, clothes, and essentials — crafted for comfort, designed for everyday elegance. Free shipping on orders over $75.
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">Browse collection</a>
+          <a href="#categories" class="btn btn-secondary">View categories</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-card hero-card--main">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=700&fit=crop" alt="">
+        </div>
+        <div class="hero-card hero-card--accent">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=500&fit=crop" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="categories">
+      <div class="section-header">
+        <p class="eyebrow">Categories</p>
+        <h2>Find your fit</h2>
+      </div>
+      <div class="category-grid">
+        <button class="category-chip active" data-filter="all">All</button>
+        <button class="category-chip" data-filter="shoes">Shoes</button>
+        <button class="category-chip" data-filter="clothes">Clothes</button>
+        <button class="category-chip" data-filter="bags">Bags</button>
+        <button class="category-chip" data-filter="accessories">Accessories</button>
+      </div>
+    </section>
+
+    <section id="products" class="products">
+      <div class="section-header">
+        <p class="eyebrow">Featured</p>
+        <h2>Shop the edit</h2>
+        <p class="section-desc">Tap <strong>Add to cart</strong> — checkout takes under a minute.</p>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="trust">
+      <div class="trust-item">
+        <span class="trust-icon">✦</span>
+        <h3>Free returns</h3>
+        <p>30-day hassle-free returns on every order.</p>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">✦</span>
+        <h3>Secure checkout</h3>
+        <p>Your payment info stays safe and encrypted.</p>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">✦</span>
+        <h3>Fast delivery</h3>
+        <p>Ships within 24 hours. Arrives in 2–5 days.</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Velour. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="index.html">Shop</a>
+      <a href="cart.html">Cart</a>
+      <a href="mailto:hello@velour.shop">Contact</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    initShopPage();
+  </script>
+</body>
+</html>
